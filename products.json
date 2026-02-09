@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Cotton Tee",
+    "slug": "classic-cotton-tee",
+    "description": "A timeless classic, this 100% cotton tee is a wardrobe staple. Soft, comfortable, and durable, it's perfect for everyday wear.",
+    "price": 25.99,
+    "images": [
+      "/image/g1.webp",
+      "/image/g2.webp"
+    ],
+    "categories": ["women", "t-shirt"]
+  },
+  {
+    "id": 2,
+    "title": "Graphic Print T-Shirt",
+    "slug": "graphic-print-t-shirt",
+    "description": "Make a statement with this stylish graphic print t-shirt. Made from a soft cotton blend, it's both comfortable and eye-catching.",
+    "price": 29.99,
+    "images": [
+      "/image/g3.webp",
+      "/image/g4.webp"
+    ],
+    "categories": ["women", "t-shirt"]
+  },
+  {
+    "id": 3,
+    "title": "Men's Casual Shirt",
+    "slug": "mens-casual-shirt",
+    "description": "A versatile and stylish casual shirt for men. Perfect for a weekend brunch or a casual day at the office.",
+    "price": 45.00,
+    "images": [
+      "/image/M1.webp",
+      "/image/M2.webp",
+      "/image/M3.webp"
+    ],
+    "categories": ["men", "shirt"]
+  },
+  {
+    "id": 4,
+    "title": "Women's Trending Top",
+    "slug": "womens-trending-top",
+    "description": "Stay on-trend with this beautiful and comfortable top for women. A must-have for your wardrobe.",
+    "price": 39.99,
+    "images": [
+      "/image/trend1.webp"
+    ],
+    "categories": ["women", "top"]
+  },
+  {
+    "id": 5,
+    "title": "Men's Trending Shirt",
+    "slug": "mens-trending-shirt",
+    "description": "A stylish and comfortable shirt for men, perfect for any occasion. Made from high-quality fabric.",
+    "price": 55.50,
+    "images": [
+      "/image/trend2.webp"
+    ],
+    "categories": ["men", "shirt"]
+  }
+]

@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./responsive.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- NAVBAR -->
+        <nav>
+            <div class="logo">
+                <h1>Shopping Cart</h1>
+            </div>
+            <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+            <ul id="nav-links">
+                <a id="home" href="">HOME</a>
+                <a id="cloth" href="#cloth-section">Cloths</a>
+                <a id="blog" href="#blog-section">Blog</a>
+                <a id="reviews" href="#review-section">Review</a>
+                <a id="contact" href="#contact-section">Contact Us</a>
+                <button id="login">Log In</button>
+                <i class="fa-solid fa-cart-shopping" id="cart-icon"></i>
+                <span id="cart-count">0</span>
+            </ul>
+        </nav>
+
+        <div id="cart" class="cart">
+            <h2 class="cart-title">Your Cart</h2>
+            <div class="cart-content">
+                </div>
+            <div class="total">
+                <div class="total-title">Total</div>
+                <div class="total-price">$0</div>
+            </div>
+            <button type="button" class="btn-buy">Buy Now</button>
+            <i class="fa-solid fa-xmark" id="close-cart"></i>
+        </div>
+
+        <!-- LOGIN BOX -->
+        <div class="loginPage">
+            <input type="text" placeholder="Enter Email" id="email"><br>
+            <input type="password" placeholder="Enter password" id="password"><br>
+            <button id="loged">Log In</button>
+        </div>
+
+        <!-- MAIN SECTION -->
+        <div class="main">
+            <div class="mainText">
+                <h1>Great Deals Exciting Offers</h1>
+                <h2>Save Upto 30% Off</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+                    Placeat sit ipsa reiciendis illum aut ex optio repellendus eaque.</p>
+                <button>Explore</button>
+            </div>
+
+            <img src="./image/main.png" alt="">
+        </div>
+
+
+        <!-- CLOTHES SECTION -->
+        <div class="cloth" id="cloth-section">
+
+            <div class="head">
+                <h1>Trending Women <span>T-Shirts</span></h1>
+            </div>
+
+            <div class="card">
+                <div class="trend">
+                    <img src="./image/g1.webp" alt="">
+                    <div class="cardText">
+                        <p>Trending T-Shirts</p>
+                        <h2>$10 only</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <button class="add-cart">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="trend">
+                    <img src="./image/g4.webp" alt="">
+                    <div class="cardText">
+                        <p>Trending T-Shirts</p>
+                        <h2>$10 only</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <button class="add-cart">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="trend">
+                    <img src="./image/g3.webp" alt="">
+                    <div class="cardText">
+                        <p>Trending T-Shirts</p>
+                        <h2>$10 only</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <button class="add-cart">Add To Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MEN SECTION -->
+            <div class="head">
+                <h1>Trending Men <span>T-Shirts</span></h1>
+            </div>
+
+            <div class="card">
+                <div class="trend">
+                    <img src="./image/M1.webp" alt="">
+                    <div class="cardText">
+                        <p>Trending T-Shirts</p>
+                        <h2>$10 only</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <button class="add-cart">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="trend">
+                    <img src="./image/M2.webp" alt="">
+                    <div class="cardText">
+                        <p>Trending T-Shirts</p>
+                        <h2>$10 only</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <button class="add-cart">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="trend">
+                    <img src="./image/M3.webp" alt="">
+                    <div class="cardText">
+                        <p>Trending T-Shirts</p>
+                        <h2>$10 only</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <button class="add-cart">Add To Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- BLOG SECTION -->
+        <div class="read" id="blog-section">
+            <div class="head">
+                <h1>Read <span>Blogs</span></h1>
+            </div>
+
+            <div class="blog">
+                <div class="blogCard">
+                    <img src="./image/trend1.webp" alt="">
+                    <div class="blogText">
+                        <h2>Girls Trending Tops</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p><br>
+                        <a href="https://www.gulahmedshop.com/collections/women">Read More</a>
+                    </div>
+                </div>
+
+                <div class="blogCard">
+                    <img src="./image/trend2.webp" alt="">
+                    <div class="blogText">
+                        <h2>Mens Trending Shirts</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p><br>
+                        <a href="https://www.gulahmedshop.com/collections/mens-clothes">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- REVIEW SECTION -->
+        <div class="reviewSection" id="review-section">
+            <div class="head">
+                <h1>Customer <span>Review</span></h1>
+            </div>
+
+            <div class="customer">
+                <div class="review">
+                    <img src="./image/r3.jpg.jpg" alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p><br>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+
+                <div class="review">
+                    <img src="./image/r2.jpg.jpg" alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p><br>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+
+                <div class="review">
+                    <img src="./image/r1.jpg.jpg" alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p><br>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- CONTACT SECTION -->
+        <div class="contact" id="contact-section">
+
+            <div class="head">
+                <h1>Contact <span>Us</span></h1>
+            </div>
+
+            <div class="contactpage">
+                <input type="text" placeholder="Enter Your Name" id="name"> <br>
+                <input type="password" placeholder="Enter Your Password" id="Password"> <br>
+                <button id="submit">Submit</button>
+            </div>
+        </div>
+
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="text">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+
+            <div class="text">
+                <h2>Product</h2>
+                <p>Our Design</p>
+                <p>Theme</p>
+                <p>Quality</p>
+                <p>Best Price</p>
+            </div>
+
+            <div class="text">
+                <h2>Quality</h2>
+                <p>Focus</p>
+                <p>Customer</p>
+                <p>Review</p>
+                <p>Offers</p>
+            </div>
+
+            <div class="text">
+                <h2>Address</h2>
+                <p>4th Floor Gate</p>
+                <p>Abar Bazar</p>
+                <p>Bangalore</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
